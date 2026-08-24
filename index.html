@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e3b3f" />
+  <meta name="description" content="Mimoza Homes — Fethiye, Seydikemer, Ortaca ve Kaş bölgelerinde seçkin konut, villa ve yatırım portföyleri sunan kurumsal gayrimenkul markası." />
+  <title>Mimoza Homes | Fethiye ve Kaş Bölgesinde Premium Gayrimenkul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-progress" aria-hidden="true"><span id="pageProgress"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Mimoza Homes ana sayfa">
+        <span class="brand-mark">MH</span>
+        <span class="brand-copy"><strong>MIMOZA</strong><small>HOMES</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#ilanlar">Aktif İlanlar</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#bolgeler">Bölgeler</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#yatirim">Yatırım Rehberi</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="text-link" data-open="search">İlan Ara</button>
+        <button type="button" class="btn btn-solid" data-open="valuation">Ücretsiz Değerleme</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <p>MENÜ</p>
+      <a href="#ilanlar">Aktif İlanlar</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#bolgeler">Bölgeler</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#yatirim">Yatırım Rehberi</a>
+      <a href="#iletisim">İletişim</a>
+      <button class="btn btn-solid full" type="button" data-open="valuation">Ücretsiz Değerleme</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow light"><span></span>Fethiye · Seydikemer · Ortaca · Kaş</div>
+          <h1>Ege ve Akdeniz hattında <em>yaşam, yatırım ve prestij</em> odaklı gayrimenkul danışmanlığı.</h1>
+          <p>Mimoza Homes; konut, villa, arsa ve yatırım portföylerini yalnızca listeleyen değil, bölgesel analiz, sunum kalitesi, proje takibi ve güven temelli danışmanlıkla yöneten kurumsal bir gayrimenkul markası olarak konumlanır.</p>
+          <div class="hero-actions">
+            <button class="btn btn-light" type="button" data-open="search">Aktif İlanları İncele</button>
+            <a class="btn btn-outline-light" href="tel:+905327388253">0 (532) 738 82 53</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal delay-1">
+          <div class="hero-card-head">
+            <span>BROKER</span>
+            <strong>İlknur Akıllı</strong>
+          </div>
+          <div class="hero-card-row"><b>Merkez Ofis</b><small>Babataşı Mah. Eğitimci Kazım Yılmaz Cad. No:2/3 Fethiye / Muğla</small></div>
+          <div class="hero-card-row"><b>Çalışma Bölgeleri</b><small>Fethiye, Seydikemer, Ortaca ve Kaş</small></div>
+          <div class="hero-card-row"><b>İletişim</b><small>0 (532) 738 82 53</small></div>
+          <button class="hero-card-action" type="button" data-open="valuation">Mülkünüz için ön değer alın <span>↗</span></button>
+        </aside>
+      </div>
+
+      <div class="shell hero-stats reveal delay-2">
+        <div class="stat-card"><strong>MUĞLA</strong><small>kıyı ve yaşam odaklı ana bölge</small></div>
+        <div class="stat-card"><strong>ANTALYA</strong><small>Kaş ile premium devam hattı</small></div>
+        <div class="stat-card"><strong>SEÇKİN</strong><small>aktif portföy ve proje kurgusu</small></div>
+        <div class="stat-card scroll-card"><span></span>Keşfet</div>
+      </div>
+    </section>
+
+    <section class="search-strip">
+      <div class="shell search-strip-inner reveal">
+        <div class="search-copy">
+          <span>HIZLI ARAMA</span>
+          <strong>İhtiyacınıza göre uygun mülkü saniyeler içinde filtreleyin.</strong>
+        </div>
+        <div class="search-fields">
+          <label><span>İşlem</span><select id="quickType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+          <label><span>Bölge</span><select id="quickRegion"><option value="all">Tümü</option><option value="fethiye">Fethiye</option><option value="seydikemer">Seydikemer</option><option value="ortaca">Ortaca</option><option value="kas">Kaş</option></select></label>
+          <label><span>Kategori</span><select id="quickCategory"><option value="all">Tümü</option><option value="villa">Villa</option><option value="daire">Daire</option><option value="arsa">Arsa</option><option value="ticari">Ticari</option></select></label>
+          <button class="search-submit" id="quickSearchBtn" type="button">Uygun İlanları Göster <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ilanlar">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow"><span></span>Aktif İlanlar</div>
+            <h2>Ziyaretçinin doğrudan inceleyebileceği, <em>detayı güçlü aktif portföyler.</em></h2>
+          </div>
+          <div class="head-side">
+            <p>Bu yapı portföy sayfası gibi kuru bir listeleme mantığıyla değil; ilan detayını, yakın çevre bilgisini, yatırım notlarını ve iletişim akışını tek deneyimde buluşturacak şekilde tasarlandı.</p>
+            <button class="text-arrow" type="button" data-open="search">Tüm ilanları filtrele <span>↗</span></button>
+          </div>
+        </div>
+        <div class="listing-grid" id="listingGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="projeler">
+      <div class="shell">
+        <div class="section-head light-head reveal">
+          <div>
+            <div class="eyebrow light"><span></span>Projeler</div>
+            <h2>Devam eden ve tamamlanan projelerle <em>kurumsal güven inşası.</em></h2>
+          </div>
+          <div class="head-side">
+            <p>Mimoza Homes yalnızca ilan gösteren bir yapı değil; süreci anlatan, proje hafızası oluşturan ve müşteriye geçmiş iş disiplinini gösteren bir marka hissi vermelidir.</p>
+          </div>
+        </div>
+
+        <div class="project-toolbar reveal">
+          <button class="project-tab active" type="button" data-project-filter="all">Tümü</button>
+          <button class="project-tab" type="button" data-project-filter="devam">Devam Eden Projeler</button>
+          <button class="project-tab" type="button" data-project-filter="tamam">Tamamlanan Projeler</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="bolgeler">
+      <div class="shell region-layout">
+        <div class="region-copy reveal">
+          <div class="eyebrow"><span></span>Bölgesel Yaklaşım</div>
+          <h2>Her bölgeyi aynı pencereden değil, <em>kendi dinamiğiyle</em> değerlendiriyoruz.</h2>
+          <p>Fethiye ve Kaş gibi premium yaşam odaklı bölgelerle, Seydikemer ve Ortaca gibi büyüme ve yatırım potansiyeli taşıyan hatlar aynı stratejiyle yönetilmez. Bölgesel dil, hedef kitle ve sunum modeli buna göre kurulur.</p>
+          <div class="region-tabs">
+            <button class="region-tab active" type="button" data-region="fethiye">Fethiye</button>
+            <button class="region-tab" type="button" data-region="seydikemer">Seydikemer</button>
+            <button class="region-tab" type="button" data-region="ortaca">Ortaca</button>
+            <button class="region-tab" type="button" data-region="kas">Kaş</button>
+          </div>
+        </div>
+
+        <div class="region-card reveal delay-1">
+          <img id="regionImage" src="https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Fethiye bölgesi" />
+          <div class="region-detail">
+            <span id="regionLabel">FETHİYE</span>
+            <h3 id="regionTitle">Yaşam kalitesi, marina etkisi ve güçlü villa talebiyle öne çıkan bölge.</h3>
+            <p id="regionText">Fethiye; yerli ve yabancı alıcı profili, tatil yaşamı ile kalıcı yaşamı bir araya getiren yapısı ve nitelikli villa/rezidans talebiyle premium bir pazardır.</p>
+            <div class="region-tags" id="regionTags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="hizmetler">
+      <div class="shell services-layout">
+        <div class="services-intro reveal">
+          <div class="eyebrow"><span></span>Kurumsal Hizmetler</div>
+          <h2>Gayrimenkul şirketinin ihtiyaç duyduğu <em>tüm temel modüller.</em></h2>
+          <p>Satış, kiralama, yatırım, değerleme, proje sunumu ve müşteri iletişim süreci tek kurumsal dil altında bir araya getirildi. Kullanıcı siteye girdiğinde yalnızca görsel değil, profesyonel bir işleyiş görmelidir.</p>
+        </div>
+        <div class="services-grid reveal delay-1">
+          <article><span>01</span><h3>Satış Danışmanlığı</h3><p>Doğru fiyat, güçlü sunum ve nitelikli alıcı yönetimiyle işlem sürecini hızlandıran danışmanlık modeli.</p></article>
+          <article><span>02</span><h3>Kiralama Yönetimi</h3><p>Kısa ve uzun dönem kiralama için kullanıcı profiline uygun, hızlı ve kontrollü süreç kurgusu.</p></article>
+          <article><span>03</span><h3>Proje Pazarlama</h3><p>Devam eden ya da tamamlanan projelerin güven veren anlatım diliyle pazarlanması.</p></article>
+          <article><span>04</span><h3>Yatırım Danışmanlığı</h3><p>Yatırımcı müşterilere bölge, geri dönüş ve kullanım senaryolarına göre yönlendirme.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="yatirim">
+      <div class="shell insight-layout">
+        <div class="insight-main reveal">
+          <div class="eyebrow"><span></span>Yatırım Rehberi</div>
+          <h2>Kıyı hattında karar verirken <em>yalnızca manzara değil, veri de önemlidir.</em></h2>
+          <p>Yabancı alıcı ilgisi, turizm hareketi, kısa dönem kiralama potansiyeli, bölgesel değer artışı ve imar özellikleri; Muğla ve Kaş hattında doğru yatırım kararının temelini oluşturur. Bu bölüm, gayrimenkul şirketinin uzmanlığını ziyaretçiye görünür kılmak için eklendi.</p>
+        </div>
+        <div class="insight-cards reveal delay-1">
+          <article>
+            <span>YATIRIM</span>
+            <h3>Kıyı bölgelerinde kısa dönem kira potansiyeli nasıl okunur?</h3>
+            <p>Yıl içi doluluk döngüsü, bölge profili ve erişim kolaylığı, yatırımcının geri dönüşünü doğrudan etkiler.</p>
+          </article>
+          <article>
+            <span>ALICI</span>
+            <h3>Villa ve arsa yatırımında yalnızca fiyat yeterli değildir.</h3>
+            <p>İmar durumu, çevre yapılaşması, talep profili ve gelecekteki kullanım biçimi birlikte değerlendirilmelidir.</p>
+          </article>
+          <article>
+            <span>SATICI</span>
+            <h3>Doğru sunum, doğru başlangıç fiyatı kadar kritiktir.</h3>
+            <p>Profesyonel görsel dil ve doğru kurgulanmış ilan içeriği, müşteri güvenini ve dönüş oranını yükseltir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="shell cta-inner reveal">
+        <div>
+          <div class="eyebrow light"><span></span>Ücretsiz Ön Değerleme</div>
+          <h2>Mülkünüzü yayınlamadan önce <em>doğru değer aralığını birlikte belirleyelim.</em></h2>
+          <p>Adres, mülk tipi ve temel bilgileri bırakın; size ön değerlendirme ve uygun stratejiyle dönüş sağlayalım.</p>
+        </div>
+        <button class="btn btn-light" type="button" data-open="valuation">Talep Oluştur</button>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="iletisim">
+      <div class="shell contact-grid">
+        <div class="contact-copy reveal">
+          <div class="eyebrow"><span></span>İletişim</div>
+          <h2>Bilgi, randevu ve ilan talepleri için <em>doğrudan ulaşın.</em></h2>
+          <p>Telefon, WhatsApp ve hızlı iletişim formu üzerinden Mimoza Homes ekibiyle doğrudan iletişim kurabilirsiniz.</p>
+          <div class="contact-cards">
+            <a href="tel:+905327388253"><small>CEP TELEFONU</small><strong>0 (532) 738 82 53</strong></a>
+            <div><small>BROKER</small><strong>İlknur Akıllı</strong></div>
+            <div><small>OFİS ADRESİ</small><strong>Babataşı Mah. Eğitimci Kazım Yılmaz Cad. No:2/3 Fethiye / Muğla</strong></div>
+          </div>
+        </div>
+        <form class="contact-form reveal delay-1" id="contactForm">
+          <div class="form-head"><span>Hızlı Talep</span><p>Bilgilerinizi bırakın, hazırlanmış WhatsApp mesajı ile talebiniz bize ulaşsın.</p></div>
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name" placeholder="Adınız Soyadınız"></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label><span>Konu</span><select name="topic"><option>Gayrimenkul Alımı</option><option>Gayrimenkul Satışı</option><option>Kiralama</option><option>Ücretsiz Değerleme</option><option>Yatırım Danışmanlığı</option><option>Proje Bilgisi</option></select></label>
+          <button class="btn btn-solid full" type="submit">Talebi WhatsApp ile Gönder</button>
+          <small class="form-note">Bu demo sürümde form, hızlı ve sorunsuz kullanım için WhatsApp yönlendirmesiyle çalışır.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-main">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">MH</span><span class="brand-copy"><strong>MIMOZA</strong><small>HOMES</small></span></a>
+      <div class="footer-links"><a href="#ilanlar">İlanlar</a><a href="#projeler">Projeler</a><a href="#bolgeler">Bölgeler</a><a href="#hizmetler">Hizmetler</a><a href="#iletisim">İletişim</a></div>
+      <div class="footer-actions"><a href="tel:+905327388253">Ara</a><a href="https://wa.me/905327388253" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>© 2026 Mimoza Homes</span><span>KVKK · Çerez Politikası · Yasal Uyarı</span></div>
+  </footer>
+
+  <div class="mobile-contact-bar" aria-label="Hızlı iletişim">
+    <a href="tel:+905327388253"><span>☎</span>Ara</a>
+    <button type="button" data-open="valuation"><span>◇</span>Değerleme</button>
+    <a href="https://wa.me/905327388253" target="_blank" rel="noopener"><span>↗</span>WhatsApp</a>
+  </div>
+
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel search-panel" role="dialog" aria-modal="true" aria-label="İlan arama">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-heading"><span>İLAN ARAMA</span><h2>Aktif ilanları filtreleyin ve detayına aynı akışta ulaşın.</h2></div>
+      <div class="modal-filters">
+        <label><span>İşlem</span><select id="filterType"><option value="all">Tümü</option><option value="satilik">Satılık</option><option value="kiralik">Kiralık</option></select></label>
+        <label><span>Bölge</span><select id="filterRegion"><option value="all">Tümü</option><option value="fethiye">Fethiye</option><option value="seydikemer">Seydikemer</option><option value="ortaca">Ortaca</option><option value="kas">Kaş</option></select></label>
+        <label><span>Kategori</span><select id="filterCategory"><option value="all">Tümü</option><option value="villa">Villa</option><option value="daire">Daire</option><option value="arsa">Arsa</option><option value="ticari">Ticari</option></select></label>
+        <label><span>Maks. Fiyat</span><select id="filterPrice"><option value="999999999">Farketmez</option><option value="5000000">5.000.000 TL</option><option value="8000000">8.000.000 TL</option><option value="12000000">12.000.000 TL</option><option value="20000000">20.000.000 TL</option></select></label>
+      </div>
+      <div class="modal-results">
+        <div class="results-head"><span id="resultCount">0 sonuç</span><button class="clear-filters" id="clearFilters" type="button">Filtreleri temizle</button></div>
+        <div id="modalListingGrid" class="modal-listing-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="listingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel listing-detail" role="dialog" aria-modal="true" aria-label="İlan detayı">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div id="listingDetail"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="valuationModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel valuation-panel" role="dialog" aria-modal="true" aria-label="Değerleme formu">
+      <button class="modal-close" type="button" data-close aria-label="Kapat">×</button>
+      <div class="modal-heading"><span>ÜCRETSİZ DEĞERLEME</span><h2>Mülkünüzü birkaç adımda tanıyalım.</h2><p>Bilgileriniz doğrudan Mimoza Homes WhatsApp hattına yönlendirilir.</p></div>
+      <form id="valuationForm" class="valuation-form">
+        <div class="step-indicator"><span class="active"></span><span></span><span></span></div>
+        <div class="form-step active" data-step="1">
+          <label><span>Bölge</span><select name="region" required><option value="">Seçin</option><option>Fethiye</option><option>Seydikemer</option><option>Ortaca</option><option>Kaş</option></select></label>
+          <label><span>Gayrimenkul Tipi</span><select name="property" required><option>Villa</option><option>Daire</option><option>Arsa</option><option>Ticari</option><option>Diğer</option></select></label>
+          <label><span>İşlem Türü</span><select name="goal" required><option>Satış</option><option>Kiralama</option><option>Genel Değer Bilgisi</option></select></label>
+          <button class="btn btn-solid full next-step" type="button">Devam Et</button>
+        </div>
+        <div class="form-step" data-step="2">
+          <label><span>Brüt m²</span><input name="sqm" required inputmode="numeric" placeholder="Örn. 180"></label>
+          <label><span>Oda Sayısı</span><select name="rooms"><option>1+1</option><option>2+1</option><option>3+1</option><option>4+1</option><option>5+1 ve üzeri</option><option>Uygulanmaz</option></select></label>
+          <label><span>Fiyat Beklentisi</span><input name="expectation" inputmode="numeric" placeholder="Opsiyonel"></label>
+          <div class="step-actions"><button class="btn btn-outline prev-step" type="button">Geri</button><button class="btn btn-solid next-step" type="button">Devam Et</button></div>
+        </div>
+        <div class="form-step" data-step="3">
+          <label><span>Ad Soyad</span><input name="name" required autocomplete="name"></label>
+          <label><span>Telefon</span><input name="phone" required autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx"></label>
+          <label><span>Not</span><textarea name="note" rows="3" placeholder="Eklemek istediğiniz detayları yazabilirsiniz."></textarea></label>
+          <div class="step-actions"><button class="btn btn-outline prev-step" type="button">Geri</button><button class="btn btn-solid" type="submit">Talebi WhatsApp'tan Gönder</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
